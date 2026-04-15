@@ -1,0 +1,12 @@
+{
+    "LANGUAGE": "English",
+    "RESOURCE_NOT_FOUND": "The requested resource was not found",
+    "RESOURCE_CONFLICT": "There is a conflict with the current state of the resource",
+    "BAD_REQUEST": "The request is invalid or cannot be served",
+    "FORBBIDEN": "You do not have permission to access this resource",
+    "UNAUTHORIZED": "Authentication is required to access this resource",
+    "UNPROCESSABLE_ENTITY": "The provided data is invalid. Please check the required fields and try again.",
+    "INTERNAL_SERVER_ERROR": "An internal server error occurred. Please try again later.",
+    "ACCOUNT_LOCKOUT_RL_ERROR": "You exceeded the number of allowed attempts. Your account is locked for {inject_here} minutes.",
+    "RATE_LIMIT_ERROR": "Too many requests. Please slow down and try again later."
+}
